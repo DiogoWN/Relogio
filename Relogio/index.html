@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Relógio</title>
+    <style>
+        body{ 
+            font: normal 20pt Arial;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Relógio</h1>
+    <div id="res"></div>
+
+    <div id="hora"></div>
+    <div id="min"></div>
+    <div id="seg"></div>
+
+    <script>
+        var res = document.getElementById('res')
+        var hora = document.getElementById('hora')
+        var min = document.getElementById('min')
+        var seg = document.getElementById('seg')
+
+        var horas = new Date()
+        hora = horas.getHours()
+
+        var minutos = new Date()
+        min = minutos.getMinutes()
+
+        var segundo = new Date()
+        seg = segundo.getSeconds()
+
+        res = `${hora}:${min}:${seg}`
+        document.write(`As horas são: ${res}`)
+    </script>
+</body>
+
+</html>
